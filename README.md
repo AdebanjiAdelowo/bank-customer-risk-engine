@@ -305,7 +305,7 @@ No API keys required, all models run locally.
 ## Project Structure
 
 ```
-03-bank-customer-risk-engine/
+bank-customer-risk-engine/
 ├── README.md
 ├── requirements.txt
 ├── pyproject.toml / uv.lock      # CPU evaluation environment (no sentence-transformer)
@@ -327,3 +327,14 @@ No API keys required, all models run locally.
 Artifacts written by the notebooks:
 - committed: UMAP charts and confusion matrices (`notebooks/*.png`)
 - gitignored: `client_embeddings.pkl`, `transaction_embeddings.pkl`, `product_catalogue_embeddings.pkl`
+
+## License
+
+The code is released under the [MIT License](LICENSE). Datasets, images and model
+weights keep their own licences.
+
+## Provenance
+
+This project was first developed in [ai-projects-portfolio](https://github.com/AdebanjiAdelowo/ai-projects-portfolio).
+Commit hashes and `docs/audits` paths quoted in result records and notes refer to
+that repository.
